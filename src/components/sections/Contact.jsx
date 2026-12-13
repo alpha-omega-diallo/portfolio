@@ -1,16 +1,9 @@
 import { useState } from 'react'
 import Reveal from '../common/Reveal'
-import {
-  DownloadIcon,
-  GithubIcon,
-  LinkedinIcon,
-  MailIcon,
-  MapPinIcon,
-  SendIcon,
-} from '../common/icons'
+import { DownloadIcon, MapPinIcon, SendIcon } from '../common/icons'
+import { SOCIAL_ICONS } from '../common/socialIcons'
 import { CONTACT, SOCIAL_LINKS } from '../../data/contact'
-
-const SOCIAL_ICONS = { GitHub: GithubIcon, LinkedIn: LinkedinIcon, Email: MailIcon }
+import { externalLinkProps } from '../../utils/links'
 
 const INPUT_CLASSES =
   'mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-white'
@@ -109,8 +102,11 @@ export default function Contact() {
       <div className="mt-12 grid gap-12 md:grid-cols-5">
         <Reveal direction="right" className="md:col-span-2">
           <p className="text-slate-600 dark:text-slate-300">
-            Je recherche une <strong className="font-semibold text-slate-900 dark:text-white">alternance en sécurité informatique</strong>.
-            Une proposition, une question ou simplement envie d&apos;échanger ? Écrivez-moi, je
+            Je recherche une{' '}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              alternance en sécurité informatique
+            </strong>
+            . Une proposition, une question ou simplement envie d&apos;échanger ? Écrivez-moi, je
             réponds rapidement.
           </p>
 
@@ -126,14 +122,12 @@ export default function Contact() {
           <ul className="mt-8 space-y-4 text-sm">
             {SOCIAL_LINKS.map(({ label, href }) => {
               const Icon = SOCIAL_ICONS[label]
-              const isExternal = href.startsWith('http')
               return (
                 <li key={label}>
                   <a
                     href={href}
-                    target={isExternal ? '_blank' : undefined}
-                    rel={isExternal ? 'noopener noreferrer' : undefined}
-                    className="inline-flex items-center gap-3 font-medium text-slate-700 hover:text-blue-600 dark:text-slate-200 dark:hover:text-blue-400"
+                    {...externalLinkProps(href)}
+                    className="inline-flex items-center gap-3 break-all font-medium text-slate-700 hover:text-blue-600 dark:text-slate-200 dark:hover:text-blue-400"
                   >
                     <Icon className="h-5 w-5 text-blue-600 dark:text-blue-400" />
                     {label === 'Email' ? CONTACT.email : label}
@@ -141,7 +135,7 @@ export default function Contact() {
                 </li>
               )
             })}
-            <li className="inline-flex items-center gap-3 text-slate-600 dark:text-slate-300">
+            <li className="flex items-center gap-3 text-slate-600 dark:text-slate-300">
               <MapPinIcon className="h-5 w-5 text-blue-600 dark:text-blue-400" />
               {CONTACT.location}
             </li>

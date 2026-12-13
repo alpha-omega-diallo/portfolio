@@ -1,4 +1,5 @@
 import { SOCIAL_LINKS } from '../../data/contact'
+import { externalLinkProps } from '../../utils/links'
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -12,8 +13,7 @@ export default function Footer() {
             <li key={link.label}>
               <a
                 href={link.href}
-                target={link.href.startsWith('http') ? '_blank' : undefined}
-                rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                {...externalLinkProps(link.href)}
                 className="font-medium text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
               >
                 {link.label}

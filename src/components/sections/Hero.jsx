@@ -1,8 +1,8 @@
 import Reveal from '../common/Reveal'
-import { ChevronDownIcon, GithubIcon, LinkedinIcon, MailIcon } from '../common/icons'
+import { ChevronDownIcon } from '../common/icons'
+import { SOCIAL_ICONS } from '../common/socialIcons'
 import { SOCIAL_LINKS } from '../../data/contact'
-
-const SOCIAL_ICONS = { GitHub: GithubIcon, LinkedIn: LinkedinIcon, Email: MailIcon }
+import { externalLinkProps } from '../../utils/links'
 
 export default function Hero() {
   return (
@@ -65,8 +65,7 @@ export default function Hero() {
               <a
                 key={label}
                 href={href}
-                target={href.startsWith('http') ? '_blank' : undefined}
-                rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                {...externalLinkProps(href)}
                 aria-label={label}
                 className="text-slate-500 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
               >
@@ -80,7 +79,7 @@ export default function Hero() {
       <a
         href="#about"
         aria-label="Défiler vers la section À propos"
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-slate-400 dark:text-slate-600"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-slate-500 dark:text-slate-400"
       >
         <ChevronDownIcon className="h-6 w-6" />
       </a>

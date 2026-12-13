@@ -37,6 +37,7 @@ function ProjectCard({ title, context, description, tags, links = [] }) {
               className="inline-flex items-center gap-1 text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
             >
               {label}
+              <span className="sr-only"> de {title} (nouvel onglet)</span>
               <ExternalLinkIcon className="h-3.5 w-3.5" />
             </a>
           ))}
@@ -119,15 +120,14 @@ export default function Projects() {
       </Reveal>
 
       <Reveal delay={150}>
-        <div role="tablist" aria-label="Filtrer les projets" className="mt-8 flex flex-wrap gap-2">
+        <div role="group" aria-label="Filtrer les projets" className="mt-8 flex flex-wrap gap-2">
           {PROJECT_CATEGORIES.map(({ id, label }) => {
             const isActive = id === activeCategory
             return (
               <button
                 key={id}
                 type="button"
-                role="tab"
-                aria-selected={isActive}
+                aria-pressed={isActive}
                 onClick={() => setActiveCategory(id)}
                 className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
                   isActive

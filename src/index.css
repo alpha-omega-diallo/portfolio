@@ -4,6 +4,29 @@
 
 html {
   scroll-behavior: smooth;
+  /* Évite que la navbar fixe masque le titre des sections ciblées par les ancres */
+  scroll-padding-top: 5rem;
+}
+
+/* Contour de focus visible pour la navigation au clavier */
+:focus-visible {
+  outline: 2px solid var(--color-blue-500);
+  outline-offset: 2px;
+}
+
+/* Respect de la préférence « réduire les animations » du système */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 body {

@@ -80,7 +80,7 @@ export default function About() {
               <div key={label} className="flex items-start gap-3">
                 <Icon className="mt-0.5 h-5 w-5 shrink-0 text-blue-600 dark:text-blue-400" />
                 <div>
-                  <dt className="text-xs font-medium uppercase tracking-wide text-slate-400 dark:text-slate-500">
+                  <dt className="text-xs font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">
                     {label}
                   </dt>
                   <dd className="text-sm font-medium text-slate-700 dark:text-slate-200">{value}</dd>

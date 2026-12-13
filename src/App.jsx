@@ -11,7 +11,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16 focus:outline-none">
         <Hero />
         <About />
         <Skills />
