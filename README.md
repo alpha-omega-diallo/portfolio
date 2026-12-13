@@ -2,7 +2,7 @@
 
 Portfolio personnel présentant mon parcours, mes compétences, mes projets et mes certifications, ainsi qu'un CV téléchargeable et un moyen de me contacter.
 
-**Démo en ligne :** _à venir (déploiement prévu sur Vercel)_
+**Démo en ligne :** [mamadou-alpha-diallo-lilac.vercel.app](https://mamadou-alpha-diallo-lilac.vercel.app)
 
 ## Stack technique
 
@@ -58,7 +58,7 @@ npm install
 - [x] Étape 10 — CV téléchargeable & Contact
 - [x] Étape 11 — SEO, favicon, Open Graph, métadonnées, perf images
 - [x] Étape 12 — Accessibilité, responsive final, revue Clean Code
-- [ ] Étape 13 — Déploiement Vercel
+- [x] Étape 13 — Déploiement Vercel
 - [ ] Vérification finale
 
 ## Licence

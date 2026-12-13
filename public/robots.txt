@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mamadou-alpha-diallo-lilac.vercel.app/sitemap.xml
