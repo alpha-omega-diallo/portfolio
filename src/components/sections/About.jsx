@@ -1,5 +1,6 @@
 import Reveal from '../common/Reveal'
 import { GraduationCapIcon, MapPinIcon, TargetIcon } from '../common/icons'
+import profilePhoto from '../../assets/images/profile.jpg'
 
 const INFO_ITEMS = [
   {
@@ -35,8 +36,12 @@ export default function About() {
 
       <div className="mt-12 grid gap-12 md:grid-cols-5 md:items-center">
         <Reveal direction="right" className="md:col-span-2">
-          <div className="mx-auto flex h-48 w-48 items-center justify-center rounded-full bg-gradient-to-tr from-blue-500 to-purple-500 text-4xl font-bold text-white shadow-lg md:h-56 md:w-56">
-            ALPHA
+          <div className="mx-auto h-48 w-48 overflow-hidden rounded-full bg-gradient-to-tr from-blue-500 to-purple-500 p-1 shadow-lg md:h-56 md:w-56">
+            <img
+              src={profilePhoto}
+              alt="Portrait de Mamadou Alpha Diallo"
+              className="h-full w-full rounded-full object-cover"
+            />
           </div>
         </Reveal>
 
