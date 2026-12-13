@@ -39,7 +39,7 @@ export default function About() {
             aria-hidden="true"
             className="mx-auto flex h-48 w-48 items-center justify-center rounded-full bg-gradient-to-tr from-blue-500 to-purple-500 text-5xl font-extrabold tracking-tight text-white shadow-lg md:h-56 md:w-56 md:text-6xl"
           >
-            MA
+            MAD
           </div>
         </Reveal>
 
