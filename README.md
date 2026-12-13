@@ -54,8 +54,8 @@ npm install
 - [x] Étape 6 — Présentation / À propos
 - [x] Étape 7 — Compétences
 - [x] Étape 8 — Expériences & Formations
-- [ ] Étape 9 — Projets & Certifications
-- [ ] Étape 10 — CV téléchargeable & Contact
+- [x] Étape 9 — Projets & Certifications
+- [x] Étape 10 — CV téléchargeable & Contact
 - [ ] Étape 11 — SEO, favicon, Open Graph, métadonnées, perf images
 - [ ] Étape 12 — Accessibilité, responsive final, revue Clean Code
 - [ ] Étape 13 — Déploiement Vercel
