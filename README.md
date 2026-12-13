@@ -49,11 +49,11 @@ npm install
 - [x] Étape 1 — Environnement, Vite, Git, GitHub
 - [x] Étape 2 — Architecture des dossiers & config CSS
 - [x] Étape 3 — README, .gitignore, LICENSE
-- [ ] Étape 4 — Layout: Navbar, Footer, menu responsive, thème clair/sombre
-- [ ] Étape 5 — Section Hero + animations au scroll
-- [ ] Étape 6 — Présentation / À propos
-- [ ] Étape 7 — Compétences
-- [ ] Étape 8 — Expériences & Formations
+- [x] Étape 4 — Layout: Navbar, Footer, menu responsive, thème clair/sombre
+- [x] Étape 5 — Section Hero + animations au scroll
+- [x] Étape 6 — Présentation / À propos
+- [x] Étape 7 — Compétences
+- [x] Étape 8 — Expériences & Formations
 - [ ] Étape 9 — Projets & Certifications
 - [ ] Étape 10 — CV téléchargeable & Contact
 - [ ] Étape 11 — SEO, favicon, Open Graph, métadonnées, perf images
