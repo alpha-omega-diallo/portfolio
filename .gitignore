@@ -27,6 +27,3 @@ dist-ssr
 .env
 .env.local
 *.bak
-
-# Fichiers déposés par l'assistant
-Claude outputs/
