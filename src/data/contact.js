@@ -1,6 +1,6 @@
 export const CONTACT = {
   email: 'dmamadoualpha915@gmail.com',
-  location: 'Bordeaux et alentours',
+  location: 'Basé à Bordeaux — mobile dans toute la France',
   cvPath: '/CV_Mamadou_Alpha_Diallo.pdf',
 }
 

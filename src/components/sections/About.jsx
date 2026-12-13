@@ -1,6 +1,6 @@
 import Reveal from '../common/Reveal'
 import { GraduationCapIcon, MapPinIcon, TargetIcon } from '../common/icons'
-import profilePhoto from '../../assets/images/profile.jpg'
+import profilePhoto from '../../assets/images/profile.webp'
 
 const INFO_ITEMS = [
   {
@@ -16,7 +16,7 @@ const INFO_ITEMS = [
   {
     Icon: MapPinIcon,
     label: 'Localisation',
-    value: 'Bordeaux, France',
+    value: 'Bordeaux — mobile dans toute la France',
   },
 ]
 
@@ -40,6 +40,10 @@ export default function About() {
             <img
               src={profilePhoto}
               alt="Portrait de Mamadou Alpha Diallo"
+              width="448"
+              height="448"
+              loading="lazy"
+              decoding="async"
               className="h-full w-full rounded-full object-cover"
             />
           </div>
