@@ -5,6 +5,7 @@ import About from './components/sections/About'
 import Skills from './components/sections/Skills'
 import Experience from './components/sections/Experience'
 import Projects from './components/sections/Projects'
+import Contact from './components/sections/Contact'
 
 function App() {
   return (
@@ -16,9 +17,7 @@ function App() {
         <Skills />
         <Experience />
         <Projects />
-        <section id="contact" className="flex min-h-screen items-center justify-center">
-          <p className="text-slate-400 dark:text-slate-600">Section CV &amp; Contact — à venir (Étape 10)</p>
-        </section>
+        <Contact />
       </main>
       <Footer />
     </>

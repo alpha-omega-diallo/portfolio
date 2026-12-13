@@ -1,8 +1,4 @@
-const SOCIAL_LINKS = [
-  { label: 'GitHub', href: 'https://github.com/alpha-omega-diallo' },
-  { label: 'LinkedIn', href: '#' },
-  { label: 'Email', href: 'mailto:dmamadoualpha915@gmail.com' },
-]
+import { SOCIAL_LINKS } from '../../data/contact'
 
 export default function Footer() {
   const year = new Date().getFullYear()

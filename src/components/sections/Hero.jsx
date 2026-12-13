@@ -1,11 +1,8 @@
 import Reveal from '../common/Reveal'
 import { ChevronDownIcon, GithubIcon, LinkedinIcon, MailIcon } from '../common/icons'
+import { SOCIAL_LINKS } from '../../data/contact'
 
-const SOCIAL_LINKS = [
-  { label: 'GitHub', href: 'https://github.com/alpha-omega-diallo', Icon: GithubIcon },
-  { label: 'LinkedIn', href: '#', Icon: LinkedinIcon },
-  { label: 'Email', href: 'mailto:dmamadoualpha915@gmail.com', Icon: MailIcon },
-]
+const SOCIAL_ICONS = { GitHub: GithubIcon, LinkedIn: LinkedinIcon, Email: MailIcon }
 
 export default function Hero() {
   return (
@@ -62,18 +59,21 @@ export default function Hero() {
 
       <Reveal delay={500}>
         <div className="mt-8 flex items-center justify-center gap-5">
-          {SOCIAL_LINKS.map(({ label, href, Icon }) => (
-            <a
-              key={label}
-              href={href}
-              target={href.startsWith('http') ? '_blank' : undefined}
-              rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
-              aria-label={label}
-              className="text-slate-500 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
-            >
-              <Icon className="h-5 w-5" />
-            </a>
-          ))}
+          {SOCIAL_LINKS.map(({ label, href }) => {
+            const Icon = SOCIAL_ICONS[label]
+            return (
+              <a
+                key={label}
+                href={href}
+                target={href.startsWith('http') ? '_blank' : undefined}
+                rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                aria-label={label}
+                className="text-slate-500 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
+              >
+                <Icon className="h-5 w-5" />
+              </a>
+            )
+          })}
         </div>
       </Reveal>
 
