@@ -73,4 +73,4 @@ export const PROJECTS = [
 // { title: '...', issuer: 'TryHackMe', date: '...', href: 'https://...' }
 export const CERTIFICATIONS = []
 
-export const LEARNING_PLATFORMS = ['TryHackMe', 'Root-Me']
+export const LEARNING_PLATFORMS = ['TryHackMe', 'Root-Me', 'OpenClassroom', 'Hack the box']
